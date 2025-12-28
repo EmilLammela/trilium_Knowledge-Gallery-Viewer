@@ -4,6 +4,8 @@
 
 ## ✨ 核心特性
 
+https://github.com/user-attachments/assets/7395ea00-1779-4478-b38d-6e94b603a3f6
+
 - **🧠 AI 智能提取**：一键调用 AI 分析当前笔记，自动提取核心知识点并生成启发式问答题。
 - **🗂️ 知识卡片**：将核心观点以精美卡片展示，支持点击放大查看详情。
 - **🔄 翻转复习**：生成类似 Anki 的正面提问、背面答案的翻转卡片，辅助记忆。
@@ -15,6 +17,9 @@
 
 1. 导入zip（取消勾选安全导入）;
 2. 作为一个按钮脚本并在启动栏（Launcher）中调用。
+<img width="371" height="526" alt="0626606cf16aac303ec1c99e8d3feec6" src="https://github.com/user-attachments/assets/9a341b6f-a27f-4e42-8a91-16bfdd7f233d" />
+<img width="1276" height="550" alt="f367f5505a85d7bd17304f48083a2552" src="https://github.com/user-attachments/assets/b31c8bcf-a836-4cc6-bc7f-5be13e74e745" />
+
 
 ## ⚙️ 配置说明 (Configuration)
 
